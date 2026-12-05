@@ -29,10 +29,10 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
 //        GIDSignIn.sharedInstance.delegate = self
 //        GIDSignIn.sharedInstance?.restorePreviousSignIn()
         self.launchOptions = launchOptions
-        let viewController: UIViewController = loadViewController()
-        self.window = UIWindow(frame: UIScreen.main.bounds)
-        self.window?.backgroundColor = UIColor.white
-        self.window?.rootViewController = viewController
+//        let viewController: UIViewController = loadViewController()
+//        self.window = UIWindow(frame: UIScreen.main.bounds)
+//        self.window?.backgroundColor = UIColor.white
+//        self.window?.rootViewController = viewController
 //        self.window?.rootViewController = UIHostingController(rootView: LoadingView())
 //        let navigationController = UINavigationController(rootViewController: viewController)
 //             window = UIWindow(frame: UIScreen.main.bounds)
@@ -40,8 +40,8 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
 //               window.rootViewController = navigationController
 //               window.makeKeyAndVisible()
 //             }
-        self.window?.makeKeyAndVisible()
-        Unity.shared.setHostMainWindow(window)
+//        self.window?.makeKeyAndVisible()
+//        Unity.shared.setHostMainWindow(window)
         GIDSignIn.sharedInstance.restorePreviousSignIn { user, error in
             if error != nil || user == nil {
               // Show the app's signed-out state.

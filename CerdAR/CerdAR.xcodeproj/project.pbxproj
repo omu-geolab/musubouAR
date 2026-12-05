@@ -15,6 +15,7 @@
 		AC2AB8F61DB778A10048931C /* Constant.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC2AB8F51DB778A10048931C /* Constant.swift */; };
 		AC2C03D41D9D1CB9009926E3 /* SwiftyJSON.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC2C03D31D9D1CB9009926E3 /* SwiftyJSON.swift */; };
 		AC2C52C61D5805F70032B689 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC2C52C51D5805F70032B689 /* AppDelegate.swift */; };
+		9477730C309CC0AE00DBC9B1 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9477730B309CC0AE00DBC9B1 /* SceneDelegate.swift */; };
 		AC2C52CB1D5805F70032B689 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = AC2C52C91D5805F70032B689 /* Main.storyboard */; };
 		AC2C52D01D5805F70032B689 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AC2C52CF1D5805F70032B689 /* Assets.xcassets */; };
 		AC2C52D31D5805F70032B689 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = AC2C52D11D5805F70032B689 /* LaunchScreen.storyboard */; };
@@ -185,6 +186,7 @@
 		AC2C03D31D9D1CB9009926E3 /* SwiftyJSON.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SwiftyJSON.swift; sourceTree = "<group>"; };
 		AC2C52C21D5805F70032B689 /* CerdAR.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CerdAR.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		AC2C52C51D5805F70032B689 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		9477730B309CC0AE00DBC9B1 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		AC2C52CA1D5805F70032B689 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		AC2C52CF1D5805F70032B689 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		AC2C52D21D5805F70032B689 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
@@ -407,6 +409,7 @@
 				D37E86951E780A6A0030B01A /* Vibration.swift */,
 				AC2AB8F51DB778A10048931C /* Constant.swift */,
 				AC2C52C51D5805F70032B689 /* AppDelegate.swift */,
+				9477730B309CC0AE00DBC9B1 /* SceneDelegate.swift */,
 				AC2C52C91D5805F70032B689 /* Main.storyboard */,
 				AC2C52D11D5805F70032B689 /* LaunchScreen.storyboard */,
 				F033F9F6219172B8008A3A2E /* ARKitGeo */,
@@ -955,6 +958,7 @@
 				F060A98C25F86A7100888F67 /* HeartView.swift in Sources */,
 				F081CE2227E2F3760017A687 /* UIViewExtension.swift in Sources */,
 				AC2C52C61D5805F70032B689 /* AppDelegate.swift in Sources */,
+				9477730C309CC0AE00DBC9B1 /* SceneDelegate.swift in Sources */,
 				D3CF68DD1D91187D008B588E /* detailView.swift in Sources */,
 				F060A99825F89ED100888F67 /* WorkoutData.swift in Sources */,
 				D37E86961E780A6A0030B01A /* Vibration.swift in Sources */,
