@@ -12,6 +12,7 @@
 		7EE70E211DEAA1B6000FB537 /* sound_near.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 7EE70E201DEAA1B6000FB537 /* sound_near.mp3 */; };
 		848A70E587222F7B3B032FB4 /* Pods_CerdAR_CerdARUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 14A87F6C8832B9EA0EF8CF23 /* Pods_CerdAR_CerdARUITests.framework */; };
 		942A6D1A2A41E17400CEC20A /* TermsView.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 942A6D192A41E17400CEC20A /* TermsView.storyboard */; };
+		9477730C309CC0AE00DBC9B1 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9477730B309CC0AE00DBC9B1 /* SceneDelegate.swift */; };
 		AC05B9FA1D811FDA0082C52A /* DataManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC05B9F91D811FDA0082C52A /* DataManager.swift */; };
 		AC2AB8F61DB778A10048931C /* Constant.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC2AB8F51DB778A10048931C /* Constant.swift */; };
 		AC2C03D41D9D1CB9009926E3 /* SwiftyJSON.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC2C03D31D9D1CB9009926E3 /* SwiftyJSON.swift */; };
@@ -178,6 +179,7 @@
 		7EE70E1E1DEAA16A000FB537 /* sound_intrusion.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = sound_intrusion.mp3; sourceTree = "<group>"; };
 		7EE70E201DEAA1B6000FB537 /* sound_near.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = sound_near.mp3; sourceTree = "<group>"; };
 		942A6D192A41E17400CEC20A /* TermsView.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; path = TermsView.storyboard; sourceTree = "<group>"; };
+		9477730B309CC0AE00DBC9B1 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		9AAB46BC60B08C9FFC3236E7 /* Pods_CerdARTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_CerdARTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		AC05B9F91D811FDA0082C52A /* DataManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DataManager.swift; sourceTree = "<group>"; };
 		AC2AB8F51DB778A10048931C /* Constant.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Constant.swift; sourceTree = "<group>"; };
@@ -416,6 +418,7 @@
 				F06D0D4B219C12CB0046747B /* SceneKit.scnassets */,
 				AC2C52D41D5805F70032B689 /* Info.plist */,
 				F03B8202268B1F8C003A6011 /* Unity.swift */,
+				9477730B309CC0AE00DBC9B1 /* SceneDelegate.swift */,
 			);
 			path = CerdAR;
 			sourceTree = "<group>";
@@ -947,6 +950,7 @@
 				F081CE2627E2FAF20017A687 /* OptionViewController.swift in Sources */,
 				D3CF68DE1D91187D008B588E /* termsView.swift in Sources */,
 				ACEE245C1D8235FE00102E10 /* MakeTagImage.swift in Sources */,
+				9477730C309CC0AE00DBC9B1 /* SceneDelegate.swift in Sources */,
 				F060A96425F2134B00888F67 /* WorkoutDetaill.swift in Sources */,
 				F033F9FA219172EC008A3A2E /* MapboxARAnchor.swift in Sources */,
 				F0986D2525B9660700CB0FE6 /* HealthKitSetupAssistant.swift in Sources */,
